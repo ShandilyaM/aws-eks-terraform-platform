@@ -1,0 +1,54 @@
+# Terraform
+**/.terraform/
+**/.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfplan.binary
+crash.log
+crash.*.log
+
+# Real tfvars (keep .example committed, never the real values)
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Backend config
+terraform/backend.tf
+
+# Kubeconfig
+kubeconfig
+kubeconfig-*
+.kube/
+
+# IDE / editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets / credentials
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+credentials
+.aws/
+
+# Helm
+charts/*.tgz
+
+# Logs
+*.log

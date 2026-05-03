@@ -1,0 +1,26 @@
+###############################################################################
+# Copy this file to terraform.tfvars and edit for your environment.
+###############################################################################
+
+region              = "us-east-1"
+environment         = "dev"
+cluster_name        = "shandilya-platform"
+kubernetes_version  = "1.30"
+vpc_cidr            = "10.0.0.0/16"
+
+# Leave azs empty to use the first three AZs of the region.
+# azs = ["us-east-1a", "us-east-1b", "us-east-1c"]
+
+node_instance_types     = ["t3.large"]
+node_group_desired_size = 2
+node_group_min_size     = 2
+node_group_max_size     = 6
+
+# ExternalDNS is opt-in because it requires a Route53 hosted zone.
+enable_external_dns         = false
+external_dns_hosted_zone_id = ""
+
+tags = {
+  CostCenter = "platform-eng"
+  Owner      = "shandilya"
+}

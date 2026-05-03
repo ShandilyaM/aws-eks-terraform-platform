@@ -1,0 +1,28 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: sample-app-html
+  namespace: demo
+  labels:
+    app.kubernetes.io/name: sample-app
+    app.kubernetes.io/component: frontend
+data:
+  index.html: |
+    <!doctype html>
+    <html lang="en">
+    <head>
+      <meta charset="utf-8">
+      <title>shandilya-platform — sample app</title>
+      <style>
+        body { font-family: -apple-system, system-ui, sans-serif; max-width: 720px; margin: 4rem auto; padding: 0 1rem; color: #1a1a1a; }
+        h1   { font-weight: 700; }
+        code { background: #f4f4f4; padding: 2px 6px; border-radius: 4px; }
+      </style>
+    </head>
+    <body>
+      <h1>It works.</h1>
+      <p>You're hitting the sample app running on the <code>shandilya-platform</code> EKS cluster,
+         routed through an ALB provisioned by the AWS Load Balancer Controller.</p>
+      <p>Pod: <code>__POD_NAME__</code></p>
+    </body>
+    </html>
